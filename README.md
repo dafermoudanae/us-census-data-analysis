@@ -17,7 +17,7 @@ The notebook and analysis notes are written in Greek. You can [view the Jupyter 
 | `Census_Data_cleaned.csv` | A cleaned version supplied with the coursework as a reference for Step 0. The notebook performs its own preprocessing using the original CSV and the lookup table. |
 | `table-5.xls` | The original FBI Excel file. In Step 6, we use it to extract the 2018 violent crime rate per 100,000 residents for each state. |
 | `violent_crime_rate_2018.csv` | A CSV generated in Step 6 containing the violent crime rate for each of the 50 U.S. states. |
-| `assignment1.B-gr(1).pdf` | The original assignment brief, including the analysis requirements and submission instructions. |
+| `assignment1.B-gr.pdf` | The original assignment brief, including the analysis requirements and submission instructions. |
 
 The CSV files can also be opened as plain text in an editor such as Notepad.
 
